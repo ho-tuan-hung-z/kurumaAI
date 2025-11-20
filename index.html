@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, interactive-widget=resizes-content" />
+    <title>AI Car Navigator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@700&family=Noto+Sans+JP:wght@400&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              display: ['Inter', 'sans-serif'],
+              sans: ['Noto Sans JP', 'sans-serif'],
+              mono: ['Roboto Mono', 'monospace'],
+            },
+            colors: {
+              primary: '#007AFF',
+              secondary: '#5856D6',
+              base: '#F9F9FB',
+              surface: '#FFFFFF',
+              accent: '#1D1D1F',
+              'on-primary': '#FFFFFF',
+              'on-dark': '#FFFFFF',
+              success: '#34C759',
+              error: '#FF3B30',
+            },
+            borderRadius: {
+              'small': '12px',
+              'card': '24px',
+              'modal': '32px',
+            },
+            boxShadow: {
+              'custom': '0 2px 8px rgba(0, 0, 0, 0.05)',
+              'custom-hover': '0 4px 12px rgba(0, 0, 0, 0.1)',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        font-family: 'Noto Sans JP', 'sans-serif';
+        background-color: #F9F9FB;
+      }
+      .glass-effect {
+        background-color: rgba(255, 255, 255, 0.6);
+        backdrop-filter: blur(10px);
+        --webkit-backdrop-filter: blur(10px);
+        border: 1px solid rgba(0, 0, 0, 0.08);
+      }
+      .font-heading { font-family: 'Inter', 'sans-serif'; letter-spacing: -0.01em; }
+      .font-body { font-family: 'Noto Sans JP', 'sans-serif'; line-height: 1.4; }
+      .font-mono { font-family: 'Roboto Mono', 'monospace'; }
+      ::-webkit-scrollbar { display: none; }
+      * {
+        -webkit-tap-highlight-color: transparent;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.1.1/",
+    "react": "https://esm.sh/react@^19.1.1",
+    "react-dom/": "https://esm.sh/react-dom@^19.1.1/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.12.0",
+    "framer-motion": "https://esm.sh/framer-motion@^12.23.12",
+    "lucide-react": "https://esm.sh/lucide-react@^0.535.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
